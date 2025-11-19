@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta Tipo de Cambio - Banguat</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Consulta de Tipo de Cambio</h1>
+            <p class="subtitle">Banco de Guatemala</p>
+        </header>
+
+        <main>
+            <section class="consulta-section">
+                <div class="card">
+                    <h2>Tipo de Cambio del Dia</h2>
+                    <div id="resultado" class="resultado">
+                        <p class="info-text">Presiona el boton para consultar el tipo de cambio actual</p>
+                    </div>
+                    <button id="btnConsultar" class="btn-primary">Consultar Tipo de Cambio</button>
+                    <div id="loading" class="loading" style="display: none;">
+                        <div class="spinner"></div>
+                        <p>Consultando...</p>
+                    </div>
+                    <div id="error" class="error-message" style="display: none;"></div>
+                </div>
+            </section>
+
+            <section class="historial-section">
+                <div class="card">
+                    <h2>Historial de Consultas</h2>
+                    <div id="historial" class="historial-container">
+                        <p class="info-text">No hay consultas previas</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Sistema de Consulta de Tipo de Cambio - Banco de Guatemala</p>
+            <p class="small-text">Datos obtenidos del API oficial del Banguat</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
