@@ -1,0 +1,19 @@
+{
+  "name": "consulta-tipo-cambio-banguat",
+  "version": "1.0.0",
+  "description": "Aplicación web para consultar tipo de cambio del Banco de Guatemala",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["banguat", "tipo-cambio", "soap", "api"],
+  "author": "Rocío López",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "sqlite3": "^5.1.6",
+    "xml2js": "^0.6.2"
+  }
+}
